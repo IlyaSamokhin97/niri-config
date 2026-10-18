@@ -252,7 +252,6 @@ window-rule {
     match app-id=r#"firefox$"# 
     exclude title="^Extension"
     open-maximized true
-    open-on-workspace "1"
 }
 
 // Open other Firefox windows (e.g. Bitwarden extension) with the third of the full width
@@ -274,13 +273,11 @@ window-rule {
 window-rule {
     match app-id="obsidian"
     open-maximized true
-    open-on-workspace "2"
 }
 
 window-rule {
     match app-id=r#"Thunderbird$"#
     open-maximized true
-    open-on-workspace "3"
 }
 
 window-rule {
