@@ -8,6 +8,10 @@
 // which may be more convenient to use.
 // See the binds section below for more spawn examples.
 
+environment {
+    QT_QPA_PLATFORMTHEME "qt6ct"
+}
+
 spawn-at-startup "noctalia"
 spawn-at-startup "/usr/lib/polkit-kde-authentication-agent-1"
 spawn-at-startup "syncthing"
