@@ -3,6 +3,7 @@ binds {
     Mod+S repeat=false hotkey-overlay-title="Open settings" { spawn "noctalia" "msg" "settings-toggle"; }
     Mod+P { spawn "noctalia" "msg" "panel-toggle" "session"; }
     Mod+E { spawn "noctalia" "msg" "panel-toggle" "launcher" "/win "; }
+    Mod+B { spawn "noctalia" "msg" "bar-toggle"; }
 
     XF86MonBrightnessUp         allow-when-locked=true { spawn "noctalia" "msg" "brightness-up"   "5%"; }
     XF86MonBrightnessDown       allow-when-locked=true { spawn "noctalia" "msg" "brightness-down" "5%"; }
