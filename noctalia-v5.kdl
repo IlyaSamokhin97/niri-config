@@ -1,16 +1,16 @@
 binds {
     Alt+Space repeat=false hotkey-overlay-title="Application Launcher" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
     Mod+S repeat=false hotkey-overlay-title="Open settings" { spawn "noctalia" "msg" "settings-toggle"; }
-    Mod+P { spawn "noctalia" "msg" "panel-toggle" "session"; }
-    Mod+E { spawn "noctalia" "msg" "panel-toggle" "launcher" "/win "; }
-    Mod+B { spawn "noctalia" "msg" "bar-toggle"; }
+    Mod+P hotkey-overlay-title="Open Noctalia Session Panel"{ spawn "noctalia" "msg" "panel-toggle" "session"; }
+    Mod+W hotkey-overlay-title="Open Noctalia Launcher Window Search"{ spawn "noctalia" "msg" "panel-toggle" "launcher" "/win "; }
+    Mod+B hotkey-overlay-title="Toggle Noctalia Bar"{ spawn "noctalia" "msg" "bar-toggle"; }
 
     XF86MonBrightnessUp         allow-when-locked=true { spawn "noctalia" "msg" "brightness-up"   "5%"; }
     XF86MonBrightnessDown       allow-when-locked=true { spawn "noctalia" "msg" "brightness-down" "5%"; }
     Shift+XF86MonBrightnessUp   allow-when-locked=true { spawn "noctalia" "msg" "brightness-up"   "1%"; }
     Shift+XF86MonBrightnessDown allow-when-locked=true { spawn "noctalia" "msg" "brightness-down" "1%"; }
 
-    Mod+Period { spawn "noctalia" "msg" "panel-toggle" "liamwh/emoji-picker:desktop"; }
+    Mod+Period hotkey-overlay-title="Open Emoji Picker" { spawn "noctalia" "msg" "panel-toggle" "liamwh/emoji-picker:desktop"; }
 }
 
 switch-events {

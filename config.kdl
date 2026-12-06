@@ -251,41 +251,48 @@ workspace "1" {}
 workspace "2" {}
 workspace "3" {}
 
-// Open main Firefox window maximized
+// Main Firefox window
 window-rule {
-    match app-id=r#"firefox$"# 
+    match app-id=r#"firefox$"#
     exclude title="^Extension"
+
     open-maximized true
+    open-on-workspace "2"
 }
 
-// Open other Firefox windows (e.g. Bitwarden extension) with the third of the full width
+// Other Firefox windows (e.g. Bitwarden extension)
 window-rule {
-    match app-id=r#"firefox$"# 
+    match app-id=r#"firefox$"#
+
     open-maximized false
     default-column-width { proportion 0.33333; }
 }
 
-// Open the Firefox picture-in-picture player as floating by default.
+// Firefox picture-in-picture player.
 window-rule {
     // This app-id regular expression will work for both:
     // - host Firefox (app-id is "firefox")
     // - Flatpak Firefox (app-id is "org.mozilla.firefox")
     match app-id=r#"firefox$"# title="^Picture-in-Picture$"
+
     open-floating true
 }
 
 window-rule {
     match app-id="obsidian"
+
     open-maximized true
 }
 
 window-rule {
     match app-id=r#"Thunderbird$"#
+
     open-maximized true
 }
 
 window-rule {
     match app-id="steam" title="Steam"
+
     open-maximized-to-edges true
 }
 
